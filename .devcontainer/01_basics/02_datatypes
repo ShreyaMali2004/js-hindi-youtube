@@ -1,0 +1,19 @@
+"use strict"
+// alert(3 + 3)
+
+let name = "Shreya"
+let age = 18
+let isLoggedIn = false
+
+console.log([name, age, isLoggedIn])
+
+console.log(typeof name)
+
+// number => 2 to power 53
+// bigint
+// string => ""
+// boolean = true or false
+// null
+// undefined
+// symbol
+// object
