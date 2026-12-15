@@ -25,4 +25,30 @@ let myFunction = function(){
     console.log("Hello, World!!");
 }
 
-console.log(myFunction);
+// console.log(myFunction);
+
+//++++++++++ Memory +++++++++++++++
+//1. Stack(Primitive)
+//2. Heap(Non-Primitive)
+
+let accountName = "Shreya@123"
+
+let anotherAccountName = accountName
+// console.log(anotherAccountName);
+
+anotherAccountName = "sm@456"
+// console.log(anotherAccountName);
+
+let userOne = {
+    Email : "Mali@123",
+    upi : "User1@ybi",
+}
+// console.log(userOne);
+
+let userTwo = userOne
+userTwo.Email = "sm@12345"
+console.log(userOne.Email);
+console.log(userTwo.Email);
+
+// In stack memory it gives the copy of original data so when we redeclare it cannot be changed in original 
+// whereas in heap it gives the reference or address of data when we redeclare it will be changed in original value
