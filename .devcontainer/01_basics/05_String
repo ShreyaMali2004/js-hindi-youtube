@@ -1,0 +1,18 @@
+const name = "Shreya "
+const repoCount = 30
+
+// console.log(name + repoCount + " value");
+
+// console.log(`My name is ${name.toUpperCase()} and The repo count is ${repoCount}`);
+
+let accountHolderName = "   Shreya-Mali   "
+console.log(accountHolderName.length);
+console.log(accountHolderName.charAt(5));
+console.log(accountHolderName.indexOf('a'));
+console.log(accountHolderName.endsWith('r'));
+console.log(accountHolderName.startsWith('s'))
+console.log(accountHolderName.slice(-4,2));
+console.log(accountHolderName.trim());
+console.log(accountHolderName.includes('-'));
+console.log(accountHolderName.lastIndexOf("Mali"));
+console.log(accountHolderName.substring(5,9));
